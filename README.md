@@ -75,7 +75,9 @@ Nossa API utiliza JWT como forma de autenticação/autorização.
 
 Para utilizar a API do Mee através do JWT é necessário ter um Token de acesso da API que deverá ser colocada no header.
 
-Token: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiZnJvbnRFbmREZXZzIiwiaWF0IjoxNjQ3ODIxNjQyfQ.5YOoYI2zHatrl5iY0BGBsEVsNjShrNG8muaQI0cENK8
+Token: Bearer <seu-token-jwt>
+
+> Nunca publique um token real no README ou no código. Gere o token no login e mantenha-o apenas no seu ambiente local.
 
 # 🔚Endpoints
 
